@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="20" role="img" aria-label="Hugging Face Models">
+  <clipPath id="edge"><rect width="155" height="20" rx="3"/></clipPath>
+  <g clip-path="url(#edge)"><path fill="#565656" d="M0 0h103v20H0z"/><path fill="#bd8520" d="M103 0h52v20h-52z"/></g>
+  <g fill="white" font-family="Verdana,Arial,sans-serif" font-size="11" text-anchor="middle">
+    <text x="13" y="14" font-size="14">&#129303;</text>
+    <text x="61.5" y="14">Hugging Face</text>
+    <text x="129.0" y="14">Models</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+defaults:
+  - _self_
+  - data: pusht
+output_model_name: L2WM
+subdir: ${now:%Y%m%d_%H%M%S}
+
+num_workers: 6
+train_split: 0.9
+seed: 3072
+img_size: 224
+patch_size: 14
+encoder_scale: tiny
+
+trainer:
+  max_epochs: 10
+  deterministic: true
+  benchmark: false
+  devices: auto
+  accelerator: gpu
+  precision: bf16
+  gradient_clip_val: 1.0
+
+loader:
+  batch_size: 128
+  num_workers: ${num_workers}
+  persistent_workers: True
+  prefetch_factor: 3
+  pin_memory: True
+
+optimizer:
+  type: AdamW
+  lr: 5e-5
+  weight_decay: 1e-3
+
+wandb:
+  enabled: False
+  config:
+    project: L2WM
+    name: L2WM
+    id: ${subdir}
+    resume: allow
+    log_model: False
+
+history_size: 3
+num_preds: 1
+embed_dim: 192
+
+predictor:
+  num_frames: ${history_size}
+  rank: 32
+  heads: 4
+  state_hidden_dim: 192
+  action_hidden_dim: 768
+
+loss:
+  wemreg:
+    weight: 3.0
+    kwargs:
+      num_proj: 1024

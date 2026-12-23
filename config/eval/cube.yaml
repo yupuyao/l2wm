@@ -1,0 +1,12 @@
+defaults:
+  - solver: cem
+  - _self_
+
+task: cube
+seed: 42
+policy: L2WM_epoch_10_object.ckpt
+eval:
+  dataset_name: cube_single_expert
+  dataset_path: null
+  ckpt_path: null
+  num_eval: 200

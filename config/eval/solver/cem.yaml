@@ -1,0 +1,4 @@
+num_samples: 300
+n_steps: 30
+topk: 30
+device: cuda

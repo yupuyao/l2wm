@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.vscode/
+.DS_Store
+outputs/
+multirun/
+wandb/
+datasets/
+weights/
+*.pt
+*.ckpt
+*.h5
+*.npz
+*.log

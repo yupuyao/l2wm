@@ -1,0 +1,12 @@
+defaults:
+  - solver: cem
+  - _self_
+
+task: reacher
+seed: 42
+policy: L2WM_epoch_10_object.ckpt
+eval:
+  dataset_name: reacher
+  dataset_path: null
+  ckpt_path: null
+  num_eval: 200
