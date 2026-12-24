@@ -4,7 +4,7 @@
 
 Official implementation for **L²WM**
 
-[![Project Page](assets/project.svg)](https://yupuyao.github.io/l2wm.github.io/) [![Hugging Face Models](assets/weights.svg)](https://huggingface.co/collections/greycat111/l2wm-6b2c0234d4088ad35e103a13) [![Paper on arXiv](assets/arxiv.svg)](https://arxiv.org/search/?query=The+Geometry+of+Action-Induced+Change+in+World+Models&searchtype=title)
+[![Project Page](assets/project.svg)](https://yupuyao.github.io/l2wm.github.io/) [![Hugging Face Models](assets/weights.svg)](https://huggingface.co/collections/greycat111/l2wm-6b2c0234d4088ad35e103a13) [![Paper on arXiv](assets/arxiv.svg)](https://arxiv.org/abs/2612.39633)
 
 ## Setup
 
@@ -47,9 +47,13 @@ We thank the authors of [LeWM](https://github.com/lucas-maes/le-wm) for releasin
 ## Citation
 
 ```bibtex
-@misc{l2wm2026,
-  title = {The Geometry of Action-Induced Change in World Models},
-  author = {Yao, Yupu and Cheng, Lu},
-  year = {2026}
+@misc{yao2026geometryactioninducedchangeworld,
+      title={The Geometry of Action-Induced Change in World Models}, 
+      author={Yupu Yao and Lu Cheng},
+      year={2026},
+      eprint={2612.39633},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.39633}, 
 }
 ```
